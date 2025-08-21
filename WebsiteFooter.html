@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Website Footer</title>
+    <style>
+      body {
+        margin: 0;
+      }
+      footer {
+        background: #2f3b45;
+        color: #e9eef3;
+      }
+      .footer {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 32px 20px;
+      }
+      .grid {
+        display: grid;
+        gap: 32px;
+        grid-template-columns: 1.2fr 1fr 1fr 1fr;
+      }
+      h3 {
+        margin: 0 0 12px;
+        font-size: 18px;
+      }
+      address {
+        font-style: normal;
+        line-height: 1.6;
+        color: #b7c2cd;
+      }
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .links a {
+        display: block;
+        padding: 10px 0;
+        color: #e9eef3;
+        text-decoration: none;
+      }
+      .links a:hover {
+        text-decoration: underline;
+      }
+      .map {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+        border: 1px solid #3b4956;
+      }
+      .bar {
+        background: #27323b;
+        color: #b7c2cd;
+      }
+      .bar .inner {
+        max-width: 1100px;
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .social a {
+        margin-left: 12px;
+        color: white;
+        text-decoration: none;
+      }
+      .social a:hover {
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <footer>
+      <div class="footer">
+        <div class="grid">
+          <section>
+            <h3>Corporate Office :</h3>
+            <address>
+              21365 Ridgetop Circle<br />
+              Suite #300<br />
+              Dulles, VA 20166<br />
+              Ph: (703) 994 4545<br />
+              Email: info@antra.net</a>
+            </address>
+
+            <div id="fb-root"></div>
+          </section>
+          <section>
+            <h3>Services</h3>
+            <ul class="links">
+              <li>
+                <a
+                  href="https://antra.net/services/technology-services"
+                  target="_blank"
+                  rel="noopener"
+                  >Technology Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://antra.net/services/business-advisory"
+                  target="_blank"
+                  rel="noopener"
+                  >Business Advisory Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://antra.net/services/professional-services"
+                  target="_blank"
+                  rel="noopener"
+                  >Professional Services</a
+                >
+              </li>
+              <li>
+                <a href="https://antra.net/blog" target="_blank" rel="noopener"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://antra.net/about-us"
+                  target="_blank"
+                  rel="noopener"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://antra.net/contact-us"
+                  target="_blank"
+                  rel="noopener"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h3>Resources</h3>
+            <ul class="links">
+              <li>
+                <a
+                  href="https://example.com/case-studies"
+                  target="_blank"
+                  rel="noopener"
+                  >Case Studies</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://example.com/white-papers"
+                  target="_blank"
+                  rel="noopener"
+                  >White Papers</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://example.com/tech-resources"
+                  target="_blank"
+                  rel="noopener"
+                  >Technology Resources</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://example.com/top-trends"
+                  target="_blank"
+                  rel="noopener"
+                  >Top Technology Trends 2017</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://example.com/agile"
+                  target="_blank"
+                  rel="noopener"
+                  >Agile Transformations</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://example.com/mobile-web"
+                  target="_blank"
+                  rel="noopener"
+                  >Web &amp; Mobile App Development</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h3>Our Locations</h3>
+            <img class="map" src="WorldMap.png" />
+          </section>
+        </div>
+      </div>
+
+      <div class="bar">
+        <div class="inner">
+          <span>© 2017 Antra, Inc. All Rights Reserved.</span>
+          <span class="social">
+            <a
+              href="https://www.facebook.com/antra.inc"
+              target="_blank"
+              rel="noopener"
+              >f</a
+            >
+            <a href="https://twitter.com" target="_blank" rel="noopener">t</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener"
+              >in</a
+            >
+          </span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

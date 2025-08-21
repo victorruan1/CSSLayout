@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1f2b33;
+  background: #f4f6f8;
+}
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.hero {
+  height: 180px;
+  color: #fff;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.15)),
+    url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600&auto=format&fit=crop")
+      center/cover no-repeat;
+  border-bottom: 6px solid #d9e7d2;
+}
+.hero-inner {
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+}
+.hero h1 {
+  margin: 0 0 18px auto;
+  padding: 10px 14px 8px;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 4px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.nav {
+  background: #dde7df;
+  border-top: 1px solid #cbd9ce;
+  border-bottom: 1px solid #cbd9ce;
+}
+.nav ul {
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nav a {
+  display: block;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #2c3b2f;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.nav a:hover {
+  background: #cfe0d2;
+  border-radius: 3px;
+}
+
+.layout {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 2fr 1fr;
+  padding: 20px 0 28px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e6edf2;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  padding: 18px;
+}
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  color: green;
+}
+.muted {
+  color: #6a7a85;
+}
+
+.product {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 12px 0;
+  border-top: 1px solid #e6edf2;
+}
+.product:first-of-type {
+  border-top: 0;
+}
+.product img {
+  width: 150px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.product h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.list li {
+  padding: 10px 0;
+  border-top: 1px solid #e6edf2;
+}
+.list li:first-child {
+  border-top: 0;
+}
+.list a {
+  text-decoration: none;
+  color: #2b6a2f;
+}
+.list a:hover {
+  text-decoration: underline;
+}
+.date {
+  color: #6a7a85;
+  font-size: 12px;
+}
+
+.footer {
+  background: #e7efe6;
+  border-top: 1px solid #cbd9ce;
+}
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  color: #5b6c5d;
+  font-size: 14px;
+}
+.footer-links a {
+  color: #4e7a50;
+  text-decoration: none;
+  margin-left: 14px;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
